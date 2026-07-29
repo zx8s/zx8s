@@ -2,6 +2,7 @@
 
 <p>i'm zxs</p>
 <p>fullstack dev, freshman year</p>
+<p>owner @ zodiac.icu</p>
 
 <img src="https://count.getloli.com/@zxs?theme=moebooru" alt=":3">
 
